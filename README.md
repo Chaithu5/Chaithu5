@@ -4,11 +4,13 @@
 
 <img src="assets/terminal.svg" alt="Terminal: Chaitanya ANV, Security Engineer. Focus: AppSec, cloud security, bug bounty hunting, AI security. Featured: AWS-Exposure-Monitor, Morning-Brief and Chaithu5.github.io" width="100%" />
 
-</div>
-
 ### Hey, I'm Chaitanya 👋
 
-Security engineer who hunts bugs for a living and writes code to kill the repetitive parts of that job. Here you'll find the tools and experiments that come out of that — offensive security tooling, cloud exposure monitoring, and the odd thing built just because it was fun to build.
+Security engineer who hunts bugs for a living and writes code to kill the repetitive parts of that job. Here you'll find the tools and experiments that come out of that: offensive security tooling, cloud exposure monitoring, and the odd thing built just because it was fun to build.
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ### 📌 Featured repositories
 
@@ -16,27 +18,40 @@ Security engineer who hunts bugs for a living and writes code to kill the repeti
   <tr>
     <td width="33%" valign="top">
       <h4><a href="https://github.com/Chaithu5/AWS-Exposure-Monitor">AWS-Exposure-Monitor</a></h4>
+      <img src="https://img.shields.io/badge/Category-Cloud%20Security-00C8FF?style=flat-square&labelColor=05070F" alt="Cloud Security" />
       <p>Read-only monitoring for internet-exposed AWS services: finds public assets, checks high-risk ports and shows what changed between runs.</p>
-      <sub><code>Python</code> <code>boto3</code> <code>pytest</code></sub>
+      <img src="https://img.shields.io/badge/Python-1E2A48?style=flat-square" alt="Python" />
+      <img src="https://img.shields.io/badge/boto3-1E2A48?style=flat-square" alt="boto3" />
+      <img src="https://img.shields.io/badge/pytest-1E2A48?style=flat-square" alt="pytest" />
     </td>
     <td width="33%" valign="top">
       <h4><a href="https://github.com/Chaithu5/morning-brief">Morning-Brief</a></h4>
-      <p>A daily news pipeline that reads 70+ sources, scores and ranks every story deterministically — no LLM in the loop — and delivers it to Telegram with a companion app to read or listen.</p>
-      <sub><code>Python</code> <code>SQLite</code> <code>GitHub Actions</code></sub>
+      <img src="https://img.shields.io/badge/Category-Automation-E8A000?style=flat-square&labelColor=05070F" alt="Automation" />
+      <p>A daily news pipeline that reads 70+ sources, scores and ranks every story deterministically (no LLM in the loop) and delivers it to Telegram with a companion app to read or listen.</p>
+      <img src="https://img.shields.io/badge/Python-1E2A48?style=flat-square" alt="Python" />
+      <img src="https://img.shields.io/badge/SQLite-1E2A48?style=flat-square" alt="SQLite" />
+      <img src="https://img.shields.io/badge/GitHub%20Actions-1E2A48?style=flat-square" alt="GitHub Actions" />
     </td>
     <td width="33%" valign="top">
       <h4><a href="https://github.com/Chaithu5/Chaithu5.github.io">Chaithu5.github.io</a></h4>
+      <img src="https://img.shields.io/badge/Category-Web-CC1414?style=flat-square&labelColor=05070F" alt="Web" />
       <p>An interactive Spider-Man and Jarvis themed site with hand-built SVG artwork, canvas effects and a secret scan before every deploy.</p>
-      <sub><code>TypeScript</code> <code>React</code> <code>Tailwind</code></sub>
+      <img src="https://img.shields.io/badge/TypeScript-1E2A48?style=flat-square" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/React-1E2A48?style=flat-square" alt="React" />
+      <img src="https://img.shields.io/badge/Tailwind-1E2A48?style=flat-square" alt="Tailwind" />
     </td>
   </tr>
 </table>
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ### 🛠️ Tools I work with
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,ts,js,react,tailwind,vite,aws,azure,gcp,terraform,jenkins,githubactions,git,linux,kali,grafana&perline=8" alt="Python, TypeScript, JavaScript, React, Tailwind CSS, Vite, AWS, Azure, Google Cloud, Terraform, Jenkins, GitHub Actions, Git, Linux, Kali Linux, Grafana" />
 </p>
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <details>
 <summary><strong>🗂️ Earlier projects</strong></summary>
