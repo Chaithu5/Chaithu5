@@ -2,24 +2,29 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-chaithu5.github.io-CC1414?style=for-the-badge&labelColor=05070F)](https://chaithu5.github.io)
 
-<img src="assets/terminal.svg" alt="Terminal: Chaitanya ANV, Security Engineer. Focus: application, cloud and AI security, automation. Featured: AWS-Exposure-Monitor and Chaithu5.github.io" width="100%" />
+<img src="assets/terminal.svg" alt="Terminal: Chaitanya ANV, Security Engineer. Focus: AppSec, cloud security, bug bounty hunting, AI security. Featured: AWS-Exposure-Monitor, Morning-Brief and Chaithu5.github.io" width="100%" />
 
 </div>
 
 ### Hey, I'm Chaitanya 👋
 
-Security engineer who likes turning repetitive security work into code. Here you'll find my tools and experiments.
+Security engineer who hunts bugs for a living and writes code to kill the repetitive parts of that job. Here you'll find the tools and experiments that come out of that — offensive security tooling, cloud exposure monitoring, and the odd thing built just because it was fun to build.
 
 ### 📌 Featured repositories
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h4><a href="https://github.com/Chaithu5/AWS-Exposure-Monitor">AWS-Exposure-Monitor</a></h4>
       <p>Read-only monitoring for internet-exposed AWS services: finds public assets, checks high-risk ports and shows what changed between runs.</p>
       <sub><code>Python</code> <code>boto3</code> <code>pytest</code></sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/Chaithu5/morning-brief">Morning-Brief</a></h4>
+      <p>A daily news pipeline that reads 70+ sources, scores and ranks every story deterministically — no LLM in the loop — and delivers it to Telegram with a companion app to read or listen.</p>
+      <sub><code>Python</code> <code>SQLite</code> <code>GitHub Actions</code></sub>
+    </td>
+    <td width="33%" valign="top">
       <h4><a href="https://github.com/Chaithu5/Chaithu5.github.io">Chaithu5.github.io</a></h4>
       <p>An interactive Spider-Man and Jarvis themed site with hand-built SVG artwork, canvas effects and a secret scan before every deploy.</p>
       <sub><code>TypeScript</code> <code>React</code> <code>Tailwind</code></sub>
