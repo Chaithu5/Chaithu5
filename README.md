@@ -6,7 +6,7 @@
 
 ### Hey, I'm Chaitanya 👋
 
-Security engineer who hunts bugs for a living and writes code to kill the repetitive parts of that job. Here you'll find the tools and experiments that come out of that: offensive security tooling, cloud exposure monitoring, and the odd thing built just because it was fun to build.
+Security engineer who's just as happy finding a flaw as fixing one, and writes code to kill the repetitive parts of that job. Here you'll find the tools and experiments that come out of that: offensive security tooling, cloud exposure monitoring, and the odd thing built just because it was fun to build.
 
 </div>
 
